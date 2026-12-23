@@ -1,79 +1,185 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:wght@200;300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <title>Cezza Ekaterina - Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ekaterina Cezza — Software Engineer</title>
+<meta name="description" content="Ekaterina Cezza, software engineer in Switzerland. Python, FastAPI, React, TypeScript, document processing and applied AI. Projects: DocChat and Wortgut.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="header">
-        <nav>
-            <h1 class="main-heading">Ekaterina Cezza</h1>
-            <ul class="main-menu">
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main class="container">
-        <div class="info">
-            <section class="about" id="about">
-                <h2>About Me</h2>
-                <img src="photo.png" alt="Photo of author" class="profile-photo">
-                <p>I am a passionate and dedicated web developer with a strong focus on building intuitive and responsive user interfaces. My goal is to create impactful digital experiences that solve real-world problems.</p>
-                <h3>Skills</h3>
-                <ul class="skills-list">
-                    <li>HTML & CSS</li>
-                    <li>JavaScript</li>
-                    <li>React.js</li>
-                    <li>Python</li>
-                    <li>SQL</li>
-                </ul>
-                <p>Currently, I am focused on growing my skills through freelance projects and temporary contracts. My ultimate aim is to secure a full-time role where I can contribute to meaningful projects while continuing to grow as a professional.</p>
-                <p>If you’re looking for someone with a keen eye for detail and a passion for creating exceptional web applications, feel free to connect with me!</p>
-            </section>
-            <section id="contact" class="contact">
-                <h2>Contact</h2>
-                <p>Feel free to reach out!</p>
-                <ul>
-                    <li><i class="fa-regular fa-envelope"></i> <a href="mailto:legalovaev83@gmail.com">legalovaev83@gmail.com</a></li>
-                    <li><i class="fa-brands fa-github"></i> <a href="https://github.com/EkaterinaLegalovaCH">GitHub</a></li>
-                    <li><i class="fa-brands fa-linkedin-in"></i> <a href="www.linkedin.com/in/ekaterina-legalova">LinkedIn</a></li>
-                </ul>
-            </section>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">ekaterina.cezza<span class="logo-dim">()</span></a>
+    <nav class="main-nav">
+      <a href="#projects" data-i18n="nav_projects">Projects</a>
+      <a href="#skills" data-i18n="nav_skills">Skills</a>
+      <a href="#background" data-i18n="nav_background">Background</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" id="lang-en" class="lang-btn active">EN</button>
+      <span class="lang-sep">|</span>
+      <button type="button" id="lang-de" class="lang-btn">DE</button>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="top">
+
+  <section class="intro">
+    <img class="photo" src="assets/photo.jpg" alt="Ekaterina Cezza" width="144" height="144">
+    <div class="intro-text">
+      <p class="mono-label">// <span data-i18n="intro_hello">hello, I am</span></p>
+      <h1>Ekaterina Cezza</h1>
+      <p class="role" data-i18n="intro_role">Software Engineer — Full-Stack / Applied AI</p>
+      <p data-i18n="intro_text">I build web applications in Python and TypeScript, mostly around documents and text: turning messy PDFs into structured data, and answers you can check against the source. I live in Switzerland and I am looking for a software engineering role here.</p>
+      <p class="intro-meta">
+        <span data-i18n="intro_location">Lützelflüh, Bern, Switzerland</span> ·
+        <span data-i18n="intro_permit">Swiss B permit — authorised to work in Switzerland</span><br>
+        <span data-i18n="intro_languages">English C1 · German A2, preparing for B1</span>
+      </p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="assets/ekaterina-cezza-cv.pdf" download data-i18n="btn_cv">Download CV (PDF)</a>
+        <a class="btn" href="https://github.com/EkaterinaLegalovaCH" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/ekaterina-legalova" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:legalovaev83@gmail.com" data-i18n="btn_email">Email</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2><span class="mono-label">// projects</span><span data-i18n="projects_title">Projects</span></h2>
+
+    <article class="project">
+      <div class="project-text">
+        <h3>DocChat</h3>
+        <p class="project-sub" data-i18n="docchat_sub">Document Q&amp;A with citations</p>
+        <p data-i18n="docchat_text">You upload PDFs and ask questions. The answers come only from your documents, and every answer shows its sources: document, page and the exact passage. I built it because a normal chatbot answer is hard to trust — here you can check where each sentence comes from.</p>
+        <ul class="facts">
+          <li data-i18n="docchat_fact1">Backend: Python/FastAPI, PyMuPDF text extraction and chunking, OpenAI embeddings, PostgreSQL with pgvector search</li>
+          <li data-i18n="docchat_fact2">Accounts with per-user documents and rate limiting (Supabase Auth)</li>
+          <li data-i18n="docchat_fact3">Frontend: React and TypeScript, deployed on Vercel and Render</li>
+          <li data-i18n="docchat_fact4">21 automated backend tests; limitations are written in the README</li>
+        </ul>
+        <p class="tech">Python · FastAPI · React · TypeScript · pgvector · Supabase</p>
+        <p class="project-links">
+          <a href="https://docchat-frontend-gules.vercel.app" target="_blank" rel="noopener" data-i18n="link_demo">Live demo</a>
+          <a href="https://github.com/EkaterinaLegalovaCH/docchat-backend" target="_blank" rel="noopener" data-i18n="link_backend">Backend code</a>
+          <a href="https://github.com/EkaterinaLegalovaCH/docchat-frontend" target="_blank" rel="noopener" data-i18n="link_frontend">Frontend code</a>
+        </p>
+        <p class="note" data-i18n="docchat_note">Note: the demo can take about 30 seconds to wake up, and it asks you to sign in.</p>
+      </div>
+      <figure class="project-shot">
+        <img src="assets/docchat.png" alt="DocChat answer with citations and sources" loading="lazy">
+      </figure>
+    </article>
+
+    <article class="project">
+      <div class="project-text">
+        <h3>Wortgut</h3>
+        <p class="project-sub" data-i18n="wortgut_sub">German reading app</p>
+        <p data-i18n="wortgut_text">I am learning German for Swiss naturalisation, and reading is how I learn best. In Wortgut you paste a German text and tap any word to see its translation. The app remembers which words you know, shows how much of a text you can already read, and suggests what to read next. I use it myself.</p>
+        <ul class="facts">
+          <li data-i18n="wortgut_fact1">Fully offline after setup: dictionary, frequency data and texts are local</li>
+          <li data-i18n="wortgut_fact2">Placement check and a known-word model (new → learning → familiar → known)</li>
+          <li data-i18n="wortgut_fact3">Per-text coverage and a “what to read next” ranking over a public-domain library</li>
+          <li data-i18n="wortgut_fact4">216 tests, CI on GitHub Actions, demo you can run in about two minutes</li>
+        </ul>
+        <p class="tech">Python · FastAPI · SQLite · spaCy · pytest</p>
+        <p class="project-links">
+          <a href="https://github.com/EkaterinaLegalovaCH/wortgut" target="_blank" rel="noopener" data-i18n="link_code">Code on GitHub</a>
+        </p>
+      </div>
+      <figure class="project-shot">
+        <img src="assets/wortgut-reader.png" alt="Wortgut reader with a word translation popup" loading="lazy">
+      </figure>
+    </article>
+  </section>
+
+  <section id="skills">
+    <h2><span class="mono-label">// skills</span><span data-i18n="skills_title">Skills</span></h2>
+    <dl class="skills">
+      <dt data-i18n="skills_languages">Languages</dt>
+      <dd>Python, TypeScript, JavaScript, SQL, HTML/CSS</dd>
+      <dt>Frontend</dt>
+      <dd>React, Vite</dd>
+      <dt>Backend</dt>
+      <dd>FastAPI, REST APIs</dd>
+      <dt data-i18n="skills_data">Data &amp; AI</dt>
+      <dd>PostgreSQL + pgvector, Supabase, OpenAI embeddings, RAG, PyMuPDF, pandas, spaCy / NLP</dd>
+      <dt data-i18n="skills_tools">Tools</dt>
+      <dd>Git, Docker, pytest, GitHub Actions, Vercel / Render</dd>
+      <dt data-i18n="skills_familiar">Familiar with</dt>
+      <dd>Java, Spring Boot</dd>
+    </dl>
+  </section>
+
+  <section id="background">
+    <h2><span class="mono-label">// background</span><span data-i18n="background_title">Background</span></h2>
+    <ul class="timeline">
+      <li>
+        <span class="when">2024 – 2025</span>
+        <div>
+          <strong data-i18n="bg_intern_title">Frontend Developer Intern, Codes-Commanders</strong>
+          <p data-i18n="bg_intern_text">Built React components for a dating app and connected them to FastAPI backend services. Code reviews and agile work with backend developers.</p>
         </div>
-        <div class="porfolio">
-            <h2>My Projects</h2>
-            <section class="projects" id="projects">
-                <div class="project-card">
-                    <h3>Recipes</h3>
-                    <img src="Recipes.png" alt="Recipes Project Screenshot" class="project-image">
-                    <p>App to save favorite recipes</p>
-                    <a href="https://chipper-frangollo-39a5e8.netlify.app/recipes" target="_blank" class="project-link">Live Demo</a>
-                    <a href="https://github.com/EkaterinaLegalovaCH/Recipes" target="_blank" class="project-link">GitHub</a>
-                </div>
-                <div class="project-card">
-                    <h3>MovieWeb App</h3>
-                    <img src="MovieWeb.png" alt="MovieWebApp" class="project-image">
-                    <p>App to save your favorit movies</p>
-                    <a href="https://afternoon-harbor-19567-39af65938a75.herokuapp.com/" target="_blank" class="project-link">Live Demo</a>
-                    <a href="https://github.com/EkaterinaLegalovaCH/movieweb_app" target="_blank" class="project-link">GitHub</a>
-                </div>
-            </section>
+      </li>
+      <li>
+        <span class="when">2023 – 2024</span>
+        <div>
+          <strong data-i18n="bg_school_title">Software Engineering Certificate, Masterschool</strong>
+          <p data-i18n="bg_school_text">Full-time software engineering programme: Python, web development, databases, testing.</p>
         </div>
+      </li>
+      <li>
+        <span class="when">2018 – 2023</span>
+        <div>
+          <strong data-i18n="bg_break_title">Career break</strong>
+          <p data-i18n="bg_break_text">Travel and learning English.</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2005 – 2018</span>
+        <div>
+          <strong data-i18n="bg_rosneft_title">Geologist and data analyst, Rosneft</strong>
+          <p data-i18n="bg_rosneft_text">13 years working with large, messy operational datasets: production analysis, forecasting models and optimisation recommendations, in teams with engineers and operations.</p>
+        </div>
+      </li>
+      <li>
+        <span class="when">2000 – 2005</span>
+        <div>
+          <strong data-i18n="bg_degree_title">Specialist Degree in Engineering</strong>
+          <p data-i18n="bg_degree_text">Tyumen State Oil and Gas University (equivalent to a Master's degree).</p>
+        </div>
+      </li>
+    </ul>
+  </section>
 
-    
-    </main>
+  <section id="contact">
+    <h2><span class="mono-label">// contact</span><span data-i18n="contact_title">Contact</span></h2>
+    <p data-i18n="contact_text">The best way to reach me is email. I usually reply within a day.</p>
+    <ul class="contact-list">
+      <li><span class="contact-label">email</span> <a href="mailto:legalovaev83@gmail.com">legalovaev83@gmail.com</a></li>
+      <li><span class="contact-label" data-i18n="contact_phone">phone</span> <a href="tel:+41763022483">+41 76 302 2483</a></li>
+      <li><span class="contact-label">linkedin</span> <a href="https://www.linkedin.com/in/ekaterina-legalova" target="_blank" rel="noopener">linkedin.com/in/ekaterina-legalova</a></li>
+      <li><span class="contact-label">github</span> <a href="https://github.com/EkaterinaLegalovaCH" target="_blank" rel="noopener">github.com/EkaterinaLegalovaCH</a></li>
+    </ul>
+  </section>
 
-    <footer class="footer">
-        <p>&copy; 2024 Ekaterina Cezza. All rights reserved.</p>
-    </footer>
+</main>
 
+<footer class="site-footer">
+  <div class="container">
+    <span>© <span id="year">2026</span> Ekaterina Cezza</span>
+    <span class="footer-dim" data-i18n="footer_text">Plain HTML, CSS and a little JavaScript. No tracking.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>

@@ -1,31 +1,20 @@
-# Ekaterina Cezza - Portfolio
+# Ekaterina Cezza — portfolio website
 
-Welcome to the repository for my personal portfolio website. This site showcases my projects, skills, and professional information.
+Personal website of Ekaterina Cezza, software engineer in Switzerland.
+Live at https://ekaterinalegalovach.github.io/portfolio-website/
 
-## Features
+Plain HTML, CSS and a little JavaScript. No framework, no build step.
+English and German versions (EN | DE switch in the header).
 
-- **About Me**: Learn more about my background, education, and skill set.
-- **Projects**: Detailed case studies of my work, including descriptions, technologies used, images, and links to live demos.
-- **Contact**: How to reach me for potential opportunities and collaborations.
-
-## Technologies Used
-
-- HTML
-- CSS
-
-## Setup
-
-To run this project locally, clone the repository and open `index.html` in your browser:
+## Run locally
 
 ```bash
-git clone https://github.com/EkaterinaLegalovaCH/portfolio-website.git
-cd portfolio-website
-open index.html
-
+python3 -m http.server 8000
+# open http://127.0.0.1:8000
 ```
 
-## Contact
+## Notes
 
-For any inquiries, please reach out to me via email at [Legalovaev83@gmail.com].
-
-Thank you for visiting my portfolio!
+- `assets/ekaterina-cezza-cv.pdf` is a copy of the current CV.
+  Replace it when the CV changes.
+- German texts are in `script.js`; English texts are in `index.html`.
