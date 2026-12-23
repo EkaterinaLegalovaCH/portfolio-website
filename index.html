@@ -12,43 +12,42 @@
 </head>
 <body>
 
-<header class="site-header">
-  <div class="container header-inner">
-    <a class="logo" href="#top">ekaterina.cezza<span class="logo-dim">()</span></a>
-    <nav class="main-nav">
-      <a href="#projects" data-i18n="nav_projects">Projects</a>
-      <a href="#skills" data-i18n="nav_skills">Skills</a>
-      <a href="#background" data-i18n="nav_background">Background</a>
-      <a href="#contact" data-i18n="nav_contact">Contact</a>
-    </nav>
-    <div class="lang-switch" role="group" aria-label="Language">
-      <button type="button" id="lang-en" class="lang-btn active">EN</button>
-      <span class="lang-sep">|</span>
-      <button type="button" id="lang-de" class="lang-btn">DE</button>
-    </div>
+<aside class="sidebar">
+  <a class="logo" href="#about">ekaterina.cezza<span class="logo-dim">()</span></a>
+  <p class="side-name">Ekaterina Cezza</p>
+  <p class="role" data-i18n="intro_role">Software Engineer — Full-Stack / Applied AI</p>
+  <p class="side-meta"><span data-i18n="intro_location">Lützelflüh, Bern, Switzerland</span><br>
+  <span data-i18n="intro_permit">Swiss B permit — authorised to work in Switzerland</span><br>
+  <span data-i18n="intro_languages">English C1 · German A2, preparing for B1</span></p>
+  <nav class="main-nav" aria-label="Sections">
+    <a href="#about" data-i18n="nav_about">About</a>
+    <a href="#projects" data-i18n="nav_projects">Projects</a>
+    <a href="#skills" data-i18n="nav_skills">Skills</a>
+    <a href="#background" data-i18n="nav_background">Background</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+  </nav>
+  <div class="side-links">
+    <a class="btn btn-primary" href="assets/ekaterina-cezza-cv.pdf" download data-i18n="btn_cv">Download CV (PDF)</a>
+    <a href="https://github.com/EkaterinaLegalovaCH" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/ekaterina-legalova" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="mailto:legalovaev83@gmail.com" data-i18n="btn_email">Email</a>
   </div>
-</header>
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" id="lang-en" class="lang-btn active">EN</button>
+    <span class="lang-sep">|</span>
+    <button type="button" id="lang-de" class="lang-btn">DE</button>
+  </div>
+</aside>
 
-<main class="container" id="top">
+<main class="content" id="top">
 
-  <section class="intro">
+  <section class="intro" id="about">
     <img class="photo" src="assets/photo.jpg" alt="Ekaterina Cezza" width="144" height="144">
     <div class="intro-text">
       <p class="mono-label">// <span data-i18n="intro_hello">hello, I am</span></p>
       <h1>Ekaterina Cezza</h1>
       <p class="role" data-i18n="intro_role">Software Engineer — Full-Stack / Applied AI</p>
       <p data-i18n="intro_text">I build web applications in Python and TypeScript, mostly around documents and text: turning messy PDFs into structured data, and answers you can check against the source. I live in Switzerland and I am looking for a software engineering role here.</p>
-      <p class="intro-meta">
-        <span data-i18n="intro_location">Lützelflüh, Bern, Switzerland</span> ·
-        <span data-i18n="intro_permit">Swiss B permit — authorised to work in Switzerland</span><br>
-        <span data-i18n="intro_languages">English C1 · German A2, preparing for B1</span>
-      </p>
-      <div class="buttons">
-        <a class="btn btn-primary" href="assets/ekaterina-cezza-cv.pdf" download data-i18n="btn_cv">Download CV (PDF)</a>
-        <a class="btn" href="https://github.com/EkaterinaLegalovaCH" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://www.linkedin.com/in/ekaterina-legalova" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" href="mailto:legalovaev83@gmail.com" data-i18n="btn_email">Email</a>
-      </div>
     </div>
   </section>
 
@@ -105,17 +104,17 @@
     <h2><span class="mono-label">// skills</span><span data-i18n="skills_title">Skills</span></h2>
     <dl class="skills">
       <dt data-i18n="skills_languages">Languages</dt>
-      <dd>Python, TypeScript, JavaScript, SQL, HTML/CSS</dd>
+      <dd class="pills"><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>SQL</span><span>HTML/CSS</span></dd>
       <dt>Frontend</dt>
-      <dd>React, Vite</dd>
+      <dd class="pills"><span>React</span><span>Vite</span></dd>
       <dt>Backend</dt>
-      <dd>FastAPI, REST APIs</dd>
+      <dd class="pills"><span>FastAPI</span><span>REST APIs</span></dd>
       <dt data-i18n="skills_data">Data &amp; AI</dt>
-      <dd>PostgreSQL + pgvector, Supabase, OpenAI embeddings, RAG, PyMuPDF, pandas, spaCy / NLP</dd>
+      <dd class="pills"><span>PostgreSQL + pgvector</span><span>Supabase</span><span>OpenAI embeddings</span><span>RAG</span><span>PyMuPDF</span><span>pandas</span><span>spaCy / NLP</span></dd>
       <dt data-i18n="skills_tools">Tools</dt>
-      <dd>Git, Docker, pytest, GitHub Actions, Vercel / Render</dd>
+      <dd class="pills"><span>Git</span><span>Docker</span><span>pytest</span><span>GitHub Actions</span><span>Vercel / Render</span></dd>
       <dt data-i18n="skills_familiar">Familiar with</dt>
-      <dd>Java, Spring Boot</dd>
+      <dd class="pills"><span>Java</span><span>Spring Boot</span></dd>
     </dl>
   </section>
 
@@ -174,7 +173,7 @@
 </main>
 
 <footer class="site-footer">
-  <div class="container">
+  <div class="footer-inner">
     <span>© <span id="year">2026</span> Ekaterina Cezza</span>
     <span class="footer-dim" data-i18n="footer_text">Plain HTML, CSS and a little JavaScript. No tracking.</span>
   </div>

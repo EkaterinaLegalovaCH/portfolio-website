@@ -3,6 +3,7 @@
 
 var translations = {
   de: {
+    nav_about: "Über mich",
     nav_projects: "Projekte",
     nav_skills: "Kenntnisse",
     nav_background: "Werdegang",
@@ -94,3 +95,23 @@ try { saved = localStorage.getItem("lang"); } catch (e) { /* ignore */ }
 if (saved === "de") { setLanguage("de"); }
 
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// Highlight the nav link of the section currently in view.
+var navLinks = document.querySelectorAll(".main-nav a");
+var sections = [];
+navLinks.forEach(function (link) {
+  var target = document.querySelector(link.getAttribute("href"));
+  if (target) { sections.push({ link: link, target: target }); }
+});
+if ("IntersectionObserver" in window && sections.length) {
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        sections.forEach(function (item) {
+          item.link.classList.toggle("active", item.target === entry.target);
+        });
+      }
+    });
+  }, { rootMargin: "-30% 0px -60% 0px" });
+  sections.forEach(function (item) { observer.observe(item.target); });
+}
