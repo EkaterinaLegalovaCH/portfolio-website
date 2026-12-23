@@ -35,6 +35,8 @@ var translations = {
     wortgut_fact3: "Abdeckung pro Text und eine „Was als Nächstes lesen“-Rangliste über eine Public-Domain-Bibliothek",
     wortgut_fact4: "216 Tests, CI auf GitHub Actions, Demo in etwa zwei Minuten startbar",
 
+    read_more: "Mehr lesen",
+    show_less: "Weniger anzeigen",
     link_demo: "Live-Demo",
     link_backend: "Backend-Code",
     link_frontend: "Frontend-Code",
@@ -115,3 +117,32 @@ if ("IntersectionObserver" in window && sections.length) {
   }, { rootMargin: "-30% 0px -60% 0px" });
   sections.forEach(function (item) { observer.observe(item.target); });
 }
+
+// Expand / collapse project cards.
+document.querySelectorAll(".toggle-btn").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    var details = btn.parentElement.querySelector(".project-details");
+    var open = details.hidden;
+    details.hidden = !open;
+    btn.setAttribute("aria-expanded", String(open));
+    var lang = document.documentElement.lang;
+    if (open) {
+      btn.textContent = lang === "de" ? translations.de.show_less : "Show less";
+      btn.setAttribute("data-i18n", "show_less");
+    } else {
+      btn.textContent = lang === "de" ? translations.de.read_more : "Read more";
+      btn.setAttribute("data-i18n", "read_more");
+    }
+    english.show_less = "Show less";
+    english.read_more = "Read more";
+  });
+});
+
+// Clicking a project screenshot also expands/collapses the card.
+document.querySelectorAll(".project-shot").forEach(function (shot) {
+  shot.style.cursor = "pointer";
+  shot.addEventListener("click", function () {
+    var btn = shot.parentElement.querySelector(".toggle-btn");
+    if (btn) { btn.click(); }
+  });
+});

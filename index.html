@@ -54,50 +54,58 @@
   <section id="projects">
     <h2><span class="mono-label">// projects</span><span data-i18n="projects_title">Projects</span></h2>
 
+    <div class="project-grid">
     <article class="project">
+      <figure class="project-shot">
+        <img src="assets/docchat.png" alt="DocChat answer with citations and sources" loading="lazy">
+      </figure>
       <div class="project-text">
         <h3>DocChat</h3>
         <p class="project-sub" data-i18n="docchat_sub">Document Q&amp;A with citations</p>
         <p data-i18n="docchat_text">You upload PDFs and ask questions. The answers come only from your documents, and every answer shows its sources: document, page and the exact passage. I built it because a normal chatbot answer is hard to trust — here you can check where each sentence comes from.</p>
-        <ul class="facts">
+        <p class="tech">Python · FastAPI · React · TypeScript · pgvector · Supabase</p>
+        <button type="button" class="toggle-btn" aria-expanded="false" data-i18n="read_more">Read more</button>
+        <div class="project-details" hidden><ul class="facts">
           <li data-i18n="docchat_fact1">Backend: Python/FastAPI, PyMuPDF text extraction and chunking, OpenAI embeddings, PostgreSQL with pgvector search</li>
           <li data-i18n="docchat_fact2">Accounts with per-user documents and rate limiting (Supabase Auth)</li>
           <li data-i18n="docchat_fact3">Frontend: React and TypeScript, deployed on Vercel and Render</li>
           <li data-i18n="docchat_fact4">21 automated backend tests; limitations are written in the README</li>
         </ul>
-        <p class="tech">Python · FastAPI · React · TypeScript · pgvector · Supabase</p>
+        
         <p class="project-links">
           <a href="https://docchat-frontend-gules.vercel.app" target="_blank" rel="noopener" data-i18n="link_demo">Live demo</a>
           <a href="https://github.com/EkaterinaLegalovaCH/docchat-backend" target="_blank" rel="noopener" data-i18n="link_backend">Backend code</a>
           <a href="https://github.com/EkaterinaLegalovaCH/docchat-frontend" target="_blank" rel="noopener" data-i18n="link_frontend">Frontend code</a>
         </p>
-        <p class="note" data-i18n="docchat_note">Note: the demo can take about 30 seconds to wake up, and it asks you to sign in.</p>
+        <p class="note" data-i18n="docchat_note">Note: the demo can take about 30 seconds to wake up, and it asks you to sign in.</p></div>
       </div>
-      <figure class="project-shot">
-        <img src="assets/docchat.png" alt="DocChat answer with citations and sources" loading="lazy">
-      </figure>
+      
     </article>
 
     <article class="project">
+      <figure class="project-shot">
+        <img src="assets/wortgut-reader.png" alt="Wortgut reader with a word translation popup" loading="lazy">
+      </figure>
       <div class="project-text">
         <h3>Wortgut</h3>
         <p class="project-sub" data-i18n="wortgut_sub">German reading app</p>
         <p data-i18n="wortgut_text">I am learning German for Swiss naturalisation, and reading is how I learn best. In Wortgut you paste a German text and tap any word to see its translation. The app remembers which words you know, shows how much of a text you can already read, and suggests what to read next. I use it myself.</p>
-        <ul class="facts">
+        <p class="tech">Python · FastAPI · SQLite · spaCy · pytest</p>
+        <button type="button" class="toggle-btn" aria-expanded="false" data-i18n="read_more">Read more</button>
+        <div class="project-details" hidden><ul class="facts">
           <li data-i18n="wortgut_fact1">Fully offline after setup: dictionary, frequency data and texts are local</li>
           <li data-i18n="wortgut_fact2">Placement check and a known-word model (new → learning → familiar → known)</li>
           <li data-i18n="wortgut_fact3">Per-text coverage and a “what to read next” ranking over a public-domain library</li>
           <li data-i18n="wortgut_fact4">216 tests, CI on GitHub Actions, demo you can run in about two minutes</li>
         </ul>
-        <p class="tech">Python · FastAPI · SQLite · spaCy · pytest</p>
+        
         <p class="project-links">
           <a href="https://github.com/EkaterinaLegalovaCH/wortgut" target="_blank" rel="noopener" data-i18n="link_code">Code on GitHub</a>
-        </p>
+        </p></div>
       </div>
-      <figure class="project-shot">
-        <img src="assets/wortgut-reader.png" alt="Wortgut reader with a word translation popup" loading="lazy">
-      </figure>
+      
     </article>
+    </div>
   </section>
 
   <section id="skills">
